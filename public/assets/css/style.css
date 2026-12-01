@@ -1,0 +1,26 @@
+/* === GALERI === */
+.grid-foto {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.kartu-foto {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,87,184,.08);
+    transition: transform .3s ease;
+}
+.kartu-foto:hover { transform: translateY(-5px); }
+.kartu-foto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.kartu-foto p {
+    padding: .7rem;
+    margin: 0;
+    text-align: center;
+    font-weight: 500;
+    color: #333;
+}
